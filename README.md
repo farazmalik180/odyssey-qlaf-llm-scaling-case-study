@@ -1,3 +1,21 @@
+---
+license: apache-2.0
+language:
+  - en
+library_name: pytorch
+tags:
+  - triton
+  - cuda-graphs
+  - tensor-cores
+  - llm-pretraining
+  - long-context
+  - flash-attention
+  - recurrent-llm
+  - qlaf
+  - a100
+  - benchmark
+---
+
 # Odyssey Route-B / QLAF Hybrid Recurrent LLM — Architecture, Triton Kernel Optimization & Multi-Seed Scaling Case Study
 
 [![Hardware](https://img.shields.io/badge/Hardware-NVIDIA%20A100%2080GB-76B900?logo=nvidia)](https://www.nvidia.com/en-us/data-center/a100/)

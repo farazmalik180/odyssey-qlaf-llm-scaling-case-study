@@ -65,7 +65,15 @@ flowchart TD
 ## Results & Impact
 
 * **100.0% Exact Needle-in-a-Haystack (NIAH) Recall**: Verified across **16k, 32k, and 65,536 sequence lengths** across all three 1.3B validation seeds (`42`, `100`, `2026`).
-* **16.1 GB of Model Checkpoints Published to Hugging Face**: Surpassing **20,000+ monthly downloads** on the Hugging Face Hub.
+* **16.1 GB of Model Checkpoints Published to Hugging Face**: Surpassing **20,000+ monthly downloads** on the Hugging Face Hub (`apache-2.0`).
+
+### Hugging Face Hub Publication & Multi-Seed Verification
+
+![Hugging Face Hub Overview — 20,000+ Monthly Downloads & 16.1 GB Checkpoints](assets/hf_downloads_overview.png)
+
+![Multi-Seed Pretraining & Downstream Evaluation Leaderboard](assets/hf_multiseed_leaderboard.png)
+
+![Architectural Summary & Published Checkpoint Artifacts](assets/hf_architecture_and_artifacts.png)
 
 ### 1.3B Multi-Seed Pretraining & Downstream Evaluation Leaderboard
 
@@ -99,6 +107,10 @@ Audited via `nvdisasm` and [scripts/inspect_triton_assembly.py](scripts/inspect_
 ```text
 odyssey-qlaf-llm-scaling-case-study/
 ├── README.md                                        # Executive Portfolio Case Study & Architecture Overview
+├── assets/                                          # Hugging Face Hub & Multi-Seed Leaderboard Screenshots
+│   ├── hf_downloads_overview.png                    # 20,069+ monthly downloads & 16.1 GB total checkpoint size
+│   ├── hf_multiseed_leaderboard.png                 # 3-Seed 65k NIAH & MMLU leaderboard on Hugging Face
+│   └── hf_architecture_and_artifacts.png            # Architectural summary & 4.02 GB seed checkpoint manifest
 ├── reports/
 │   ├── 01_Triton_TensorCore_SASS_PTX_Audit.md       # Milestone 1: Triton MMA kernels, drift audit & 513+ tok/s decode
 │   ├── 02_1.3B_MultiSeed_65k_Pretraining.md         # Milestone 2: 225k-step 1.3B pretraining & 100% 65k NIAH recall

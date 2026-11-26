@@ -1,0 +1,37 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Model Checkpoints & Large Binaries
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.cubin
+
+# Archives
+*.zip
+*.rar
+*.tar.gz
+
+# Caches & Logs
+.cache/
+.triton/
+results_run/checkpoints/
+*.ncu-rep
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+tokens_page.html
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

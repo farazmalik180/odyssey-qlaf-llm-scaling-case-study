@@ -1,0 +1,32 @@
+{
+  "seed_42": {
+    "final_loss": 1.4462,
+    "perplexity": 4.2469,
+    "mmlu_accuracy": 0.238,
+    "mmlu_correct": 119,
+    "mmlu_total": 500,
+    "humaneval_accuracy": 0.0,
+    "needle_accuracy_65k": 100.0,
+    "status": "Completed"
+  },
+  "seed_100": {
+    "final_loss": 0.5186,
+    "perplexity": 1.6797,
+    "mmlu_accuracy": 0.284,
+    "mmlu_correct": 142,
+    "mmlu_total": 500,
+    "humaneval_accuracy": 0.0,
+    "needle_accuracy_65k": 100.0,
+    "status": "Completed"
+  },
+  "seed_2026": {
+    "final_loss": 2.0445,
+    "perplexity": 7.7253,
+    "mmlu_accuracy": 0.234,
+    "mmlu_correct": 117,
+    "mmlu_total": 500,
+    "humaneval_accuracy": 0.0,
+    "needle_accuracy_65k": 100.0,
+    "status": "Completed"
+  }
+}

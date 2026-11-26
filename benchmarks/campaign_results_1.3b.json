@@ -1,0 +1,26 @@
+[
+  {
+    "Seed": 42,
+    "Final Loss": 1.4462,
+    "Perplexity": 4.2469,
+    "MMLU %": "23.8%",
+    "Human Eval %": "0.0%",
+    "Needle 65k %": "100.0%"
+  },
+  {
+    "Seed": 100,
+    "Final Loss": 0.5186,
+    "Perplexity": 1.6797,
+    "MMLU %": "28.4%",
+    "Human Eval %": "0.0%",
+    "Needle 65k %": "100.0%"
+  },
+  {
+    "Seed": 2026,
+    "Final Loss": 2.0445,
+    "Perplexity": 7.7253,
+    "MMLU %": "23.4%",
+    "Human Eval %": "0.0%",
+    "Needle 65k %": "100.0%"
+  }
+]

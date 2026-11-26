@@ -1,0 +1,491 @@
+{
+  "cuda": "12.1",
+  "device": "NVIDIA A100-SXM4-80GB",
+  "hits": [
+    {
+      "file": "/tmp/.triton/8f2ad75e6bf53eed43e1b47f065bbd129560bf9947efab48bb77b3e10d043fd6/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/8f2ad75e6bf53eed43e1b47f065bbd129560bf9947efab48bb77b3e10d043fd6/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/2d37e84629ecb349ef9f9269bd11479fdd9ad6e612812dd6f96bf186442f5456/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/2d37e84629ecb349ef9f9269bd11479fdd9ad6e612812dd6f96bf186442f5456/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/e59a30fce4baf462d9fe61779e7f8c57c632677f4544f76b067c08eeea4e7b40/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/e59a30fce4baf462d9fe61779e7f8c57c632677f4544f76b067c08eeea4e7b40/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/d3a9f6d39fcc594214253943817c9afae9126dfa630fda16c34d80a30779505e/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/d3a9f6d39fcc594214253943817c9afae9126dfa630fda16c34d80a30779505e/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9e0487351471a061a9586f3d0fd010af0fd4874d13b081cb530a53857ea243f1/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9e0487351471a061a9586f3d0fd010af0fd4874d13b081cb530a53857ea243f1/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/7c7b1212c9cd5b1db38841c9fd7eaf9da9cea54935889283111f1756cfadfe0a/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/7c7b1212c9cd5b1db38841c9fd7eaf9da9cea54935889283111f1756cfadfe0a/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/fafcc8f46beb44e60808743749f1d515a662f0079d50429a977b4a5a82acb055/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/fafcc8f46beb44e60808743749f1d515a662f0079d50429a977b4a5a82acb055/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/ac1d65cff514cf1f0d0f696a4a52dfb62fb15353cce0a58b9b2c8531976b643a/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/ac1d65cff514cf1f0d0f696a4a52dfb62fb15353cce0a58b9b2c8531976b643a/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/335e753aa91aee867487f014d8d534a09c0ea5df9be46c1536eb7858496fa1c1/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/335e753aa91aee867487f014d8d534a09c0ea5df9be46c1536eb7858496fa1c1/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/6cfc63491aa16be29e908b84fecfbf99f448c55142db81be8274953365c5daea/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/6cfc63491aa16be29e908b84fecfbf99f448c55142db81be8274953365c5daea/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9a555d03b9f414b802291d26bdd30672e6c57f37066122b991b151c267d9b498/_prefill_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9a555d03b9f414b802291d26bdd30672e6c57f37066122b991b151c267d9b498/_prefill_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/1f3629aa9f91c1c313e639fad1ba2ef14f7e2271c9a8b0b3ed1c53ab978231b7/_prefill_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/1f3629aa9f91c1c313e639fad1ba2ef14f7e2271c9a8b0b3ed1c53ab978231b7/_prefill_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/7fc791f8b8f40ed5e68ab5357dd760dff30f5ecb0d0a23ee50212d6d12376ee1/_prefill_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/7fc791f8b8f40ed5e68ab5357dd760dff30f5ecb0d0a23ee50212d6d12376ee1/_prefill_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9cbe98258cf2c114bf10f5b7daeb1abc511c5a400a70edb98af113db3f4114d5/_prefill_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9cbe98258cf2c114bf10f5b7daeb1abc511c5a400a70edb98af113db3f4114d5/_prefill_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/e7b7b311177398088536677bc8dddfe8bfe3435d14c03e0b53f48a75ea17f6d2/_decode_strict_fused_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": false
+    },
+    {
+      "file": "/tmp/.triton/e7b7b311177398088536677bc8dddfe8bfe3435d14c03e0b53f48a75ea17f6d2/_decode_strict_fused_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": false
+    },
+    {
+      "file": "/tmp/.triton/92eee9b9e59b400d29aba835274bff0be45d93d8bc6989611f4ad80d97ecfe08/_prefill_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/92eee9b9e59b400d29aba835274bff0be45d93d8bc6989611f4ad80d97ecfe08/_prefill_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/c8bbbab3f6be622b33156fa821516a1d875cbc3b38342309775264bd2c50bffb/_prefill_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/c8bbbab3f6be622b33156fa821516a1d875cbc3b38342309775264bd2c50bffb/_prefill_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/2980b2b49b9b50634bfa31485dd7cb3dcaf80bf004e0448deda5ce287968a609/_prefill_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/2980b2b49b9b50634bfa31485dd7cb3dcaf80bf004e0448deda5ce287968a609/_prefill_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/1a4a5f8780cda01e17cc9f98e76370052399ce8ea5491d7a090ebf84ecf911cb/_prefill_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/1a4a5f8780cda01e17cc9f98e76370052399ce8ea5491d7a090ebf84ecf911cb/_prefill_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/58ba06eb858aa945cfdebfb95538674278535b42d8125bf4aa9c0c741fb17c4e/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/58ba06eb858aa945cfdebfb95538674278535b42d8125bf4aa9c0c741fb17c4e/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/4e94d4951475cc14d8a166b1d7e728b324b143205b7eba872e75c02d16586699/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/4e94d4951475cc14d8a166b1d7e728b324b143205b7eba872e75c02d16586699/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/8707b7fa6727044dc164140d29b487ec12dc9e173b0c30c24e268c02c960ac7e/_decode_strict_fused_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": false
+    },
+    {
+      "file": "/tmp/.triton/8707b7fa6727044dc164140d29b487ec12dc9e173b0c30c24e268c02c960ac7e/_decode_strict_fused_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": false
+    },
+    {
+      "file": "/tmp/.triton/90373fa52c54d124cfd66cf3ebe14833439e94db4288f1ba58ec7b2feed700c4/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/90373fa52c54d124cfd66cf3ebe14833439e94db4288f1ba58ec7b2feed700c4/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/3569ff65bb2fe86e33158e1594fe93b1e679bb4a0965f09a8cadd0e735fce051/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/3569ff65bb2fe86e33158e1594fe93b1e679bb4a0965f09a8cadd0e735fce051/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/8f2ad75e6bf53eed43e1b47f065bbd129560bf9947efab48bb77b3e10d043fd6/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/8f2ad75e6bf53eed43e1b47f065bbd129560bf9947efab48bb77b3e10d043fd6/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/2d37e84629ecb349ef9f9269bd11479fdd9ad6e612812dd6f96bf186442f5456/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/2d37e84629ecb349ef9f9269bd11479fdd9ad6e612812dd6f96bf186442f5456/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/e59a30fce4baf462d9fe61779e7f8c57c632677f4544f76b067c08eeea4e7b40/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/e59a30fce4baf462d9fe61779e7f8c57c632677f4544f76b067c08eeea4e7b40/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/d3a9f6d39fcc594214253943817c9afae9126dfa630fda16c34d80a30779505e/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/d3a9f6d39fcc594214253943817c9afae9126dfa630fda16c34d80a30779505e/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9e0487351471a061a9586f3d0fd010af0fd4874d13b081cb530a53857ea243f1/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9e0487351471a061a9586f3d0fd010af0fd4874d13b081cb530a53857ea243f1/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/7c7b1212c9cd5b1db38841c9fd7eaf9da9cea54935889283111f1756cfadfe0a/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/7c7b1212c9cd5b1db38841c9fd7eaf9da9cea54935889283111f1756cfadfe0a/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/fafcc8f46beb44e60808743749f1d515a662f0079d50429a977b4a5a82acb055/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/fafcc8f46beb44e60808743749f1d515a662f0079d50429a977b4a5a82acb055/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/ac1d65cff514cf1f0d0f696a4a52dfb62fb15353cce0a58b9b2c8531976b643a/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/ac1d65cff514cf1f0d0f696a4a52dfb62fb15353cce0a58b9b2c8531976b643a/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/335e753aa91aee867487f014d8d534a09c0ea5df9be46c1536eb7858496fa1c1/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/335e753aa91aee867487f014d8d534a09c0ea5df9be46c1536eb7858496fa1c1/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/6cfc63491aa16be29e908b84fecfbf99f448c55142db81be8274953365c5daea/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/6cfc63491aa16be29e908b84fecfbf99f448c55142db81be8274953365c5daea/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9a555d03b9f414b802291d26bdd30672e6c57f37066122b991b151c267d9b498/_prefill_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9a555d03b9f414b802291d26bdd30672e6c57f37066122b991b151c267d9b498/_prefill_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/1f3629aa9f91c1c313e639fad1ba2ef14f7e2271c9a8b0b3ed1c53ab978231b7/_prefill_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/1f3629aa9f91c1c313e639fad1ba2ef14f7e2271c9a8b0b3ed1c53ab978231b7/_prefill_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/7fc791f8b8f40ed5e68ab5357dd760dff30f5ecb0d0a23ee50212d6d12376ee1/_prefill_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/7fc791f8b8f40ed5e68ab5357dd760dff30f5ecb0d0a23ee50212d6d12376ee1/_prefill_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9cbe98258cf2c114bf10f5b7daeb1abc511c5a400a70edb98af113db3f4114d5/_prefill_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/9cbe98258cf2c114bf10f5b7daeb1abc511c5a400a70edb98af113db3f4114d5/_prefill_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/e7b7b311177398088536677bc8dddfe8bfe3435d14c03e0b53f48a75ea17f6d2/_decode_strict_fused_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": false
+    },
+    {
+      "file": "/tmp/.triton/e7b7b311177398088536677bc8dddfe8bfe3435d14c03e0b53f48a75ea17f6d2/_decode_strict_fused_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": false
+    },
+    {
+      "file": "/tmp/.triton/92eee9b9e59b400d29aba835274bff0be45d93d8bc6989611f4ad80d97ecfe08/_prefill_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/92eee9b9e59b400d29aba835274bff0be45d93d8bc6989611f4ad80d97ecfe08/_prefill_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/c8bbbab3f6be622b33156fa821516a1d875cbc3b38342309775264bd2c50bffb/_prefill_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/c8bbbab3f6be622b33156fa821516a1d875cbc3b38342309775264bd2c50bffb/_prefill_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/2980b2b49b9b50634bfa31485dd7cb3dcaf80bf004e0448deda5ce287968a609/_prefill_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/2980b2b49b9b50634bfa31485dd7cb3dcaf80bf004e0448deda5ce287968a609/_prefill_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/1a4a5f8780cda01e17cc9f98e76370052399ce8ea5491d7a090ebf84ecf911cb/_prefill_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/1a4a5f8780cda01e17cc9f98e76370052399ce8ea5491d7a090ebf84ecf911cb/_prefill_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/58ba06eb858aa945cfdebfb95538674278535b42d8125bf4aa9c0c741fb17c4e/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/58ba06eb858aa945cfdebfb95538674278535b42d8125bf4aa9c0c741fb17c4e/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/4e94d4951475cc14d8a166b1d7e728b324b143205b7eba872e75c02d16586699/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/4e94d4951475cc14d8a166b1d7e728b324b143205b7eba872e75c02d16586699/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/8707b7fa6727044dc164140d29b487ec12dc9e173b0c30c24e268c02c960ac7e/_decode_strict_fused_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": false
+    },
+    {
+      "file": "/tmp/.triton/8707b7fa6727044dc164140d29b487ec12dc9e173b0c30c24e268c02c960ac7e/_decode_strict_fused_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": false
+    },
+    {
+      "file": "/tmp/.triton/90373fa52c54d124cfd66cf3ebe14833439e94db4288f1ba58ec7b2feed700c4/_decode_project_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/90373fa52c54d124cfd66cf3ebe14833439e94db4288f1ba58ec7b2feed700c4/_decode_project_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/3569ff65bb2fe86e33158e1594fe93b1e679bb4a0965f09a8cadd0e735fce051/_decode_readout_tsc_kernel.ptx",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.triton/3569ff65bb2fe86e33158e1594fe93b1e679bb4a0965f09a8cadd0e735fce051/_decode_readout_tsc_kernel.cubin",
+      "mma.sync": true,
+      "ldmatrix": true
+    },
+    {
+      "file": "/tmp/.cache/hub/models--gpt2/snapshots/607a30d783dfa663caf39e06633721c8d4cfcd7e/merges.txt",
+      "mma.sync": false,
+      "ldmatrix": false
+    }
+  ]
+}
